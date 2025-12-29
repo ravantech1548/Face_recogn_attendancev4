@@ -77,6 +77,9 @@ frontend/frontend.log
 logs/
 log/
 
+# Backup Files
+ip_monitor_backups/
+
 # SSL Certificates and Keys
 ssl/
 *.pem

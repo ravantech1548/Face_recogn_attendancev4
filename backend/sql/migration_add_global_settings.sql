@@ -27,3 +27,4 @@ COMMENT ON COLUMN global_settings.setting_key IS 'Unique identifier for the sett
 COMMENT ON COLUMN global_settings.setting_value IS 'Value of the setting (stored as text, interpreted based on setting_type)';
 COMMENT ON COLUMN global_settings.setting_type IS 'Type of the setting: string, number, boolean, or json';
 
+

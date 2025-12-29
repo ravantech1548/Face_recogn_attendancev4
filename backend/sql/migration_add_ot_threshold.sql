@@ -28,3 +28,4 @@ UPDATE staff SET ot_threshold_minutes = 30 WHERE ot_threshold_minutes IS NULL;
 -- Add comment to the column
 COMMENT ON COLUMN staff.ot_threshold_minutes IS 'Grace period in minutes after work_end_time before overtime starts. OT calculation only applies if overtime_enabled is TRUE.';
 
+

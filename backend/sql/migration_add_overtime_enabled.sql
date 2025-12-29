@@ -27,3 +27,4 @@ UPDATE staff SET overtime_enabled = FALSE WHERE overtime_enabled IS NULL;
 -- Add comment to the column
 COMMENT ON COLUMN staff.overtime_enabled IS 'Whether staff member is eligible for overtime tracking';
 
+
